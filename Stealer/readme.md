@@ -92,8 +92,7 @@ Imagine a SOC team wants to test or sharpen their juniour analysts DFIR ability:
 1. They compile `chimera.exe` and deploy it in a VM with dummy files or simulate a infection chain.
 2. The simulator runs, attempting registry persistence, mock encryption, and fake C2 communication.
 3. The EDR flags the registry write and process injection attempt, etc.
-4. The analyst tre
-
+4. The analyst treats the alert as a real detection and conducts an IR with a report.
 ---
 
 
