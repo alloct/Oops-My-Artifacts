@@ -1,7 +1,8 @@
 # Oops I dropped my artifacts! - Stealer simulator 
+![cart](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDhmd2E5NWZlbGd0MnZtZGNzZGZzbGE1Nmhkbjl2Y3BkYnk1cHdlMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MDJ9IbxxvDUQM/giphy.gif)
 
 ## Overview
-The program, referred to as `chimera`, is a **stealer simulator** written in C#. It is designed to mimic the behaviors of sophisticated malware, such as LummaC2, without causing actual harm. Its primary purpose is to serve as an training and testing tool for security analysts and Endpoint Detection and Response (EDR) systems. By simulating realistic malicious behaviors in a safe and controlled manner, it helps cybersecurity professionals understand malware tactics, improve detection capabilities, and validate security tools.
+`Chimera`, is a **stealer emulator** written in C#. It is designed to mimic the typical behaviors of off the shelf stealer without causing actual harm. Its primary purpose is to serve as an training and testing tool for security analysts and Endpoint Detection and Response (EDR) systems. By simulating realistic malicious behaviors in a safe and controlled manner, it helps cybersecurity professionals understand malware tactics, improve detection capabilities, and validate security tools.
 
 This simulator is **non-destructive**, meaning it does not encrypt real files, exfiltrate sensitive data, or damage systems. Instead, it uses safe operations like writing to temporary files and contacting `example.com` to emulate malware actions ethically.
 
