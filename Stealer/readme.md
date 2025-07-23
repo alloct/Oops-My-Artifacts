@@ -3,7 +3,7 @@
 ## Overview
 The program, referred to as `chimera`, is a **stealer simulator** written in C#. It is designed to mimic the behaviors of sophisticated malware, such as LummaC2, without causing actual harm. Its primary purpose is to serve as an training and testing tool for security analysts and Endpoint Detection and Response (EDR) systems. By simulating realistic malicious behaviors in a safe and controlled manner, it helps cybersecurity professionals understand malware tactics, improve detection capabilities, and validate security tools.
 
-This simulator is **non-destructive**, meaning it does not encrypt real files, exfiltrate sensitive data, or damage systems. Instead, it uses safe operations—like writing to temporary files and contacting `example.com` to emulate malware actions ethically.
+This simulator is **non-destructive**, meaning it does not encrypt real files, exfiltrate sensitive data, or damage systems. Instead, it uses safe operations like writing to temporary files and contacting `example.com` to emulate malware actions ethically.
 
 The key objectives of the simulator are:
 - **Training security analysts** to recognize and respond to malware behaviors, track operations, and cleanup a system.
@@ -30,7 +30,7 @@ The simulator replicates several Tactics, Techniques, and Procedures (TTPs) comm
 - Creates a dummy file in the temporary directory and applies a mock XOR encryption, simulating evasion behavior without affecting real data.
 
 ### 5. Process Injection
-- Opens a handle to a legitimate process (e.g., `notepad.exe`) with full access rights, mimicking code injection—a technique used to hide malicious activity without actual injection.
+- Opens a handle to a legitimate process (e.g., `notepad.exe`) with full access rights, mimicking code injection techniques used to hide malicious activity without actual injection.
 
 ### 6. Sensitive Data Collection
 - **Clipboard Access**: Attempts to grab clipboard contents (safely truncated) to simulate data theft.
